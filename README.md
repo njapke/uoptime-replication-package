@@ -28,16 +28,16 @@ If you use this software in a publication, please cite it as:
 Please also cite the corresponding paper as:
 
 ```bibtex
-@article{japke_uoptime,
-    title       ={{$\mu$OpTime}: Statically Reducing the Execution Time of Microbenchmark Suites Using Stability Metrics}, 
-    author      ={Nils Japke and Martin Grambow and Christoph Laaber and David Bermbach},
+@article{japke_uoptime_2025,
+    title       = {{$\mu$OpTime}: Statically Reducing the Execution Time of Microbenchmark Suites Using Stability Metrics}, 
+    author      = {Nils Japke and Martin Grambow and Christoph Laaber and David Bermbach},
     journal     = {{ACM} Transactions on Software Engineering and Methodology},
-    volume      = {},
-    number      = {},
-    pages       = {1--26},
+    volume      = {34},
+    number      = {8},
+    numpages    = {26},
     year        = {2025},
     publisher   = {Association for Computing Machinery},
-    url         = {http://dx.doi.org/10.1145/3715322},
+    url         = {https://doi.org/10.1145/3715322},
     doi         = {10.1145/3715322}
 }
 ```
